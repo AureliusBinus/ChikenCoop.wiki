@@ -1,0 +1,1 @@
+![Logo Faculty-of-Engineering BiNus](https://engineering.binus.ac.id/files/2019/07/logo-faculty-of-engineering.svg )
